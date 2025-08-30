@@ -38,7 +38,7 @@ This logical hierarchy provides a clear, reliable, and interpretable method for 
 #### **Installation**
 1.  **Clone the repository:**
     ```bash
-    git clone [your_repo_link]
+    git clone https://github.com/syedsami1/hand_gesture_recognition.git
     cd hand_gesture_recognition
     ```
 2.  **Create and activate a virtual environment** (recommended):
